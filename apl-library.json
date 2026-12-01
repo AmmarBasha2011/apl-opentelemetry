@@ -1,0 +1,20 @@
+{
+  "name": "opentelemetry",
+  "package": "opentelemetry-sdk",
+  "version": "1.0.0",
+  "title": "مكتبة opentelemetry — التتبع والمراقبة للغة APL",
+  "description": "التتبع والمراقبة. كلمات عربية للغة APL تلف حزمة opentelemetry.",
+  "entry": "opentelemetry_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "opentelemetry-sdk"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "opentelemetry"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-opentelemetry"
+}
