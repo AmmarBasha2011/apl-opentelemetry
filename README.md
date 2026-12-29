@@ -1,3 +1,5 @@
+Last updated: 2026-12-01
+
 # مكتبة opentelemetry للغة APL
 
 التتبع والمراقبة. كلمات عربية للغة APL تلف حزمة Python الحقيقية `opentelemetry`.
